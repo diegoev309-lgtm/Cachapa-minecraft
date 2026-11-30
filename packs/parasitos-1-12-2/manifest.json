@@ -1,10 +1,10 @@
 {
   "pack_id": "parasitos-1-12-2",
-  "version": "2026.11.29-2251",
+  "version": "2026.11.29-2306",
   "base_path": "packs/parasitos-1-12-2",
   "mc_version": "1.12.2",
   "forge_version": "14.23.5.2864",
-  "total_files": 371,
+  "total_files": 379,
   "files": [
     {
       "path": "mods/!mixinbooter-12.4.jar",
@@ -47,6 +47,38 @@
       "url": "https://raw.githubusercontent.com/diegoev309-lgtm/Cachapa-minecraft/main/packs/parasitos-1-12-2/mods/ApexGunAddon-1.12.2-0.1.2.jar"
     },
     {
+      "path": "mods/AppleSkin-mc1.12-1.0.14.jar",
+      "category": "mods",
+      "size": 33683,
+      "sha256": "4bbd37edecff0b420ab0eea166b5d7b4b41a9870bfb8647bf243140dc57f101e",
+      "optional": true,
+      "url": "https://raw.githubusercontent.com/diegoev309-lgtm/Cachapa-minecraft/main/packs/parasitos-1-12-2/mods/AppleSkin-mc1.12-1.0.14.jar"
+    },
+    {
+      "path": "mods/AquaAcrobatics-1.15.4.jar",
+      "category": "mods",
+      "size": 182194,
+      "sha256": "506ee8e264c347fad33302183b8f4daddb05d5e5f75c0b6d833266c886e127ce",
+      "optional": false,
+      "url": "https://raw.githubusercontent.com/diegoev309-lgtm/Cachapa-minecraft/main/packs/parasitos-1-12-2/mods/AquaAcrobatics-1.15.4.jar"
+    },
+    {
+      "path": "mods/artifacts-1.12.2-1.2.4.jar",
+      "category": "mods",
+      "size": 254421,
+      "sha256": "00fb044e13d4c827d97c551733cad20c547ee591bddf662fe9c41839749098d5",
+      "optional": false,
+      "url": "https://raw.githubusercontent.com/diegoev309-lgtm/Cachapa-minecraft/main/packs/parasitos-1-12-2/mods/artifacts-1.12.2-1.2.4.jar"
+    },
+    {
+      "path": "mods/Baubles-1.12-1.5.2.jar",
+      "category": "mods",
+      "size": 108450,
+      "sha256": "b32010b2f2778aa1188585e7ead91ad46d4cb2c715f9c778a61848ba7fe51f8d",
+      "optional": false,
+      "url": "https://raw.githubusercontent.com/diegoev309-lgtm/Cachapa-minecraft/main/packs/parasitos-1-12-2/mods/Baubles-1.12-1.5.2.jar"
+    },
+    {
       "path": "mods/bettercaves-1.12.2-2.0.4.jar",
       "category": "mods",
       "size": 193604,
@@ -55,12 +87,28 @@
       "url": "https://raw.githubusercontent.com/diegoev309-lgtm/Cachapa-minecraft/main/packs/parasitos-1-12-2/mods/bettercaves-1.12.2-2.0.4.jar"
     },
     {
+      "path": "mods/BetterMineshaftsForge-1.12.2-2.2.1.jar",
+      "category": "mods",
+      "size": 305086,
+      "sha256": "6380ad3f470c38337e545afec5418084e95bd7ec3cd75658f9da81e46a2288b1",
+      "optional": false,
+      "url": "https://raw.githubusercontent.com/diegoev309-lgtm/Cachapa-minecraft/main/packs/parasitos-1-12-2/mods/BetterMineshaftsForge-1.12.2-2.2.1.jar"
+    },
+    {
       "path": "mods/Bookshelf-1.12.2-2.3.590.jar",
       "category": "mods",
       "size": 266636,
       "sha256": "043afbddfd567e753a893f5a8f0e052db7c45209a08d09d9dcf32cadca764109",
       "optional": false,
       "url": "https://raw.githubusercontent.com/diegoev309-lgtm/Cachapa-minecraft/main/packs/parasitos-1-12-2/mods/Bookshelf-1.12.2-2.3.590.jar"
+    },
+    {
+      "path": "mods/BountifulBaubles-1.12.2-0.1.8.jar",
+      "category": "mods",
+      "size": 447825,
+      "sha256": "aa4c7609455916fb9f6dea575f164f89304f20cfe42cf93dd681e77a87181a9d",
+      "optional": false,
+      "url": "https://raw.githubusercontent.com/diegoev309-lgtm/Cachapa-minecraft/main/packs/parasitos-1-12-2/mods/BountifulBaubles-1.12.2-0.1.8.jar"
     },
     {
       "path": "mods/Clumps-3.1.2.jar",
@@ -77,6 +125,14 @@
       "sha256": "c50f933ad448d9149d20c5cf95b2bf1a996d2a3e4adc9e98243e166ea3f67628",
       "optional": false,
       "url": "https://raw.githubusercontent.com/diegoev309-lgtm/Cachapa-minecraft/main/packs/parasitos-1-12-2/mods/EnchantingPlus-1.12.2-5.0.179.jar"
+    },
+    {
+      "path": "mods/EnchantmentDescriptions-1.12.2-1.1.20.jar",
+      "category": "mods",
+      "size": 17072,
+      "sha256": "a67a4cf91eb47c7cf345ad8ae956688e29b55bb99b03024d43981595e4282b96",
+      "optional": true,
+      "url": "https://raw.githubusercontent.com/diegoev309-lgtm/Cachapa-minecraft/main/packs/parasitos-1-12-2/mods/EnchantmentDescriptions-1.12.2-1.1.20.jar"
     },
     {
       "path": "mods/entityculling-1.12.2-1.6.3.jar",
@@ -181,6 +237,14 @@
       "sha256": "eabb5fc9bdbff1620db5e567663ac2f1bfedc02f7f3004313e7fdde66ec11d16",
       "optional": false,
       "url": "https://raw.githubusercontent.com/diegoev309-lgtm/Cachapa-minecraft/main/packs/parasitos-1-12-2/mods/SilentLib-1.12.2-3.0.14%2B168.jar"
+    },
+    {
+      "path": "mods/SoManyEnchantments-1.0.9-1.12.2.jar",
+      "category": "mods",
+      "size": 2596097,
+      "sha256": "1c3ffefe1c293e69330551fa64013ccc5f33873a4de8626c99e43755e132a006",
+      "optional": false,
+      "url": "https://raw.githubusercontent.com/diegoev309-lgtm/Cachapa-minecraft/main/packs/parasitos-1-12-2/mods/SoManyEnchantments-1.0.9-1.12.2.jar"
     },
     {
       "path": "mods/SpartanShields-1.12.2-1.5.5.jar",
