@@ -1,10 +1,10 @@
 {
   "pack_id": "parasitos-1-12-2",
-  "version": "2026.11.29-2306",
+  "version": "2026.11.30-0920",
   "base_path": "packs/parasitos-1-12-2",
   "mc_version": "1.12.2",
   "forge_version": "14.23.5.2864",
-  "total_files": 379,
+  "total_files": 380,
   "files": [
     {
       "path": "mods/!mixinbooter-12.4.jar",
@@ -93,6 +93,14 @@
       "sha256": "6380ad3f470c38337e545afec5418084e95bd7ec3cd75658f9da81e46a2288b1",
       "optional": false,
       "url": "https://raw.githubusercontent.com/diegoev309-lgtm/Cachapa-minecraft/main/packs/parasitos-1-12-2/mods/BetterMineshaftsForge-1.12.2-2.2.1.jar"
+    },
+    {
+      "path": "mods/BetterTabs-1.0.4.jar",
+      "category": "mods",
+      "size": 21728,
+      "sha256": "7f0f510696c136dc4152264622e54f42bde6aad715468fd5fe898d653f78e776",
+      "optional": true,
+      "url": "https://raw.githubusercontent.com/diegoev309-lgtm/Cachapa-minecraft/main/packs/parasitos-1-12-2/mods/BetterTabs-1.0.4.jar"
     },
     {
       "path": "mods/Bookshelf-1.12.2-2.3.590.jar",
@@ -2378,7 +2386,7 @@
       "path": "config/splash.properties",
       "category": "config",
       "size": 376,
-      "sha256": "c54cd9f3dc2b6c316f3385851b7f8e434aff49098d59c41ad8ce923b54d97b27",
+      "sha256": "c903bdae2c1870a26e1b3462558d261df89037fb5507d15072d28a614efb2893",
       "optional": false,
       "url": "https://raw.githubusercontent.com/diegoev309-lgtm/Cachapa-minecraft/main/packs/parasitos-1-12-2/config/splash.properties"
     },
