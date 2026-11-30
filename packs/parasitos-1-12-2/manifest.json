@@ -1,10 +1,10 @@
 {
   "pack_id": "parasitos-1-12-2",
-  "version": "2026.11.30-0920",
+  "version": "2026.11.30-0924",
   "base_path": "packs/parasitos-1-12-2",
   "mc_version": "1.12.2",
   "forge_version": "14.23.5.2864",
-  "total_files": 380,
+  "total_files": 381,
   "files": [
     {
       "path": "mods/!mixinbooter-12.4.jar",
@@ -125,6 +125,14 @@
       "sha256": "f3ce670e0087f4c6b770fd05ae5c3dfd8462f74c62397932ea72954d1c6c8df4",
       "optional": false,
       "url": "https://raw.githubusercontent.com/diegoev309-lgtm/Cachapa-minecraft/main/packs/parasitos-1-12-2/mods/Clumps-3.1.2.jar"
+    },
+    {
+      "path": "mods/CustomSkinLoader_Universal-15.1.jar",
+      "category": "mods",
+      "size": 222917,
+      "sha256": "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb",
+      "optional": true,
+      "url": "https://raw.githubusercontent.com/diegoev309-lgtm/Cachapa-minecraft/main/packs/parasitos-1-12-2/mods/CustomSkinLoader_Universal-15.1.jar"
     },
     {
       "path": "mods/EnchantingPlus-1.12.2-5.0.179.jar",
