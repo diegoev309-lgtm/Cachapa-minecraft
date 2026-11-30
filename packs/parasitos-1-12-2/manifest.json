@@ -1,10 +1,10 @@
 {
   "pack_id": "parasitos-1-12-2",
-  "version": "2026.11.30-0924",
+  "version": "2026.11.30-1548",
   "base_path": "packs/parasitos-1-12-2",
   "mc_version": "1.12.2",
   "forge_version": "14.23.5.2864",
-  "total_files": 381,
+  "total_files": 383,
   "files": [
     {
       "path": "mods/!mixinbooter-12.4.jar",
@@ -191,6 +191,14 @@
       "url": "https://raw.githubusercontent.com/diegoev309-lgtm/Cachapa-minecraft/main/packs/parasitos-1-12-2/mods/llibrary-1.7.20-1.12.2.jar"
     },
     {
+      "path": "mods/Nether-API-v1.5.4-mc1.12.2.jar",
+      "category": "mods",
+      "size": 558097,
+      "sha256": "101321b0872705155fa3652b1df97e128a92db7a6d8901b8bb2bd964a45ce871",
+      "optional": false,
+      "url": "https://raw.githubusercontent.com/diegoev309-lgtm/Cachapa-minecraft/main/packs/parasitos-1-12-2/mods/Nether-API-v1.5.4-mc1.12.2.jar"
+    },
+    {
       "path": "mods/NoCubes_SRP_Combat_Addon_3.0.0.jar",
       "category": "mods",
       "size": 516195,
@@ -325,6 +333,14 @@
       "sha256": "92d27852bd081fc9cd2d95172cbf4473fa697653f6236bb3f5779eef60960ad4",
       "optional": false,
       "url": "https://raw.githubusercontent.com/diegoev309-lgtm/Cachapa-minecraft/main/packs/parasitos-1-12-2/mods/u_team_core-forge-1.12.2-2.2.5.375.jar"
+    },
+    {
+      "path": "mods/unseens-nether-backport-0.9.jar",
+      "category": "mods",
+      "size": 47321411,
+      "sha256": "0e33279ffe83da7ff18e19c01fa17cf31eb66873f9676a9164a4c0cf58f08490",
+      "optional": false,
+      "url": "https://raw.githubusercontent.com/diegoev309-lgtm/Cachapa-minecraft/main/packs/parasitos-1-12-2/mods/unseens-nether-backport-0.9.jar"
     },
     {
       "path": "mods/useful_backpacks-1.12.2-1.5.4.85.jar",
@@ -2394,7 +2410,7 @@
       "path": "config/splash.properties",
       "category": "config",
       "size": 376,
-      "sha256": "c903bdae2c1870a26e1b3462558d261df89037fb5507d15072d28a614efb2893",
+      "sha256": "24e7f403e29ad3816ce0b71bf5f2d84c0224d6cec9ecf7e7cb395dc9c87dc120",
       "optional": false,
       "url": "https://raw.githubusercontent.com/diegoev309-lgtm/Cachapa-minecraft/main/packs/parasitos-1-12-2/config/splash.properties"
     },
