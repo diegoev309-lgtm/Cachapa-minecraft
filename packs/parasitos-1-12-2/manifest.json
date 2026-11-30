@@ -1,6 +1,6 @@
 {
   "pack_id": "parasitos-1-12-2",
-  "version": "2026.11.29-2246",
+  "version": "2026.11.29-2251",
   "base_path": "packs/parasitos-1-12-2",
   "mc_version": "1.12.2",
   "forge_version": "14.23.5.2864",
@@ -209,8 +209,8 @@
     {
       "path": "mods/srplorelock-1.0.0.jar",
       "category": "mods",
-      "size": 37443,
-      "sha256": "a2dbe88d5146c38a27444203bb9fa20b864b094572ee22dfc6bf75887824057f",
+      "size": 37447,
+      "sha256": "7d7d651577c1e491eae199cb24a61e39a0c77712b9089cc1ce00f25d35119fbe",
       "optional": false,
       "url": "https://raw.githubusercontent.com/diegoev309-lgtm/Cachapa-minecraft/main/packs/parasitos-1-12-2/mods/srplorelock-1.0.0.jar"
     },
